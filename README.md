@@ -25,5 +25,4 @@ Use this as a template or starter for any project needing a multi-step, validate
 - Yup (for validation)  
 - CSS — minimal custom styling  
 
-## 📂 Repo Structure
 
